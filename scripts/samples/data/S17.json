@@ -1,0 +1,96 @@
+{
+  "id": "S17",
+  "filename": "S17-{ironmonger.slug}-bill-2318.jpg",
+  "firm": "ironmonger",
+  "layout": "handwritten-bill",
+  "expectedFlags": ["LOW_CONFIDENCE"],
+  "render": {
+    "crossed_out": "4,050"
+  },
+  "extraction": {
+    "document_type": "invoice",
+    "supplier": {
+      "name": "{ironmonger.name}",
+      "address": "Pune, Maharashtra",
+      "tax_id": null,
+      "country": "IN"
+    },
+    "buyer": {
+      "name": "{interiors.short}",
+      "tax_id": null
+    },
+    "invoice_number": "2318",
+    "issue_date": "2026-11-13",
+    "due_date": null,
+    "date_as_printed": "13/11/26",
+    "currency": "INR",
+    "amounts_include_tax": false,
+    "line_items": [
+      {
+        "description": "Drawer channel 18\" (pair)",
+        "code": null,
+        "quantity": "8",
+        "unit_price": "285.00",
+        "tax_rate": null,
+        "amount": "2280.00"
+      },
+      {
+        "description": "Cabinet hinge",
+        "code": null,
+        "quantity": "24",
+        "unit_price": "45.00",
+        "tax_rate": null,
+        "amount": "1080.00"
+      },
+      {
+        "description": "Wood screws (box)",
+        "code": null,
+        "quantity": "3",
+        "unit_price": "120.00",
+        "tax_rate": null,
+        "amount": "360.00"
+      },
+      {
+        "description": "Wood adhesive 1 kg",
+        "code": null,
+        "quantity": "2",
+        "unit_price": "390.00",
+        "tax_rate": null,
+        "amount": "780.00"
+      }
+    ],
+    "tax_lines": [],
+    "subtotal": null,
+    "discount_total": null,
+    "shipping_total": null,
+    "tax_total": null,
+    "rounding_adjustment": null,
+    "total": "4500.00",
+    "amount_paid": null,
+    "amount_due": null,
+    "payment_terms": null,
+    "confidence": {
+      "supplier_name": 0.88,
+      "invoice_number": 0.87,
+      "issue_date": 0.8,
+      "due_date": 0.87,
+      "currency": 0.89,
+      "line_items": 0.58,
+      "subtotal": 0.88,
+      "tax_total": 0.87,
+      "total": 0.62
+    },
+    "issues": [
+      {
+        "code": "handwritten",
+        "field": null,
+        "note": "Lines, date and total are written by hand."
+      },
+      {
+        "code": "crossed_out",
+        "field": "total",
+        "note": "4,050 crossed out, 4,500 written beside it."
+      }
+    ]
+  }
+}

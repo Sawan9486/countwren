@@ -1,0 +1,105 @@
+{
+  "id": "S18",
+  "filename": "S18-{fabrics.slug}-{fabrics.code}-1127.pdf",
+  "firm": "fabrics",
+  "layout": "gst-tax-invoice",
+  "expectedFlags": [],
+  "render": {
+    "place": "Maharashtra (27)",
+    "bank": "XXXX XXXX 6021",
+    "email": "showroom@example.com",
+    "due_as_printed": "16-12-2026"
+  },
+  "extraction": {
+    "document_type": "invoice",
+    "supplier": {
+      "name": "{fabrics.name}",
+      "address": "Pune, Maharashtra",
+      "tax_id": "27AADFD8765K1Z4",
+      "country": "IN"
+    },
+    "buyer": {
+      "name": "{interiors.name}",
+      "tax_id": "27AAQFS5678M1Z2"
+    },
+    "invoice_number": "{fabrics.code}/1127/26-27",
+    "issue_date": "2026-11-16",
+    "due_date": "2026-12-16",
+    "date_as_printed": "16-11-2026",
+    "currency": "INR",
+    "amounts_include_tax": false,
+    "line_items": [
+      {
+        "description": "Linen curtain fabric (metres)",
+        "code": "5309",
+        "quantity": "85",
+        "unit_price": "640.00",
+        "tax_rate": "5",
+        "amount": "54400.00"
+      },
+      {
+        "description": "Velvet upholstery fabric (metres)",
+        "code": "5801",
+        "quantity": "42",
+        "unit_price": "980.00",
+        "tax_rate": "5",
+        "amount": "41160.00"
+      },
+      {
+        "description": "Stitching and fitting",
+        "code": "998821",
+        "quantity": "1",
+        "unit_price": "18500.00",
+        "tax_rate": "18",
+        "amount": "18500.00"
+      }
+    ],
+    "tax_lines": [
+      {
+        "label": "CGST 2.5%",
+        "rate": "2.5",
+        "taxable_amount": "95560.00",
+        "amount": "2389.00"
+      },
+      {
+        "label": "SGST 2.5%",
+        "rate": "2.5",
+        "taxable_amount": "95560.00",
+        "amount": "2389.00"
+      },
+      {
+        "label": "CGST 9%",
+        "rate": "9",
+        "taxable_amount": "18500.00",
+        "amount": "1665.00"
+      },
+      {
+        "label": "SGST 9%",
+        "rate": "9",
+        "taxable_amount": "18500.00",
+        "amount": "1665.00"
+      }
+    ],
+    "subtotal": "114060.00",
+    "discount_total": null,
+    "shipping_total": null,
+    "tax_total": "8108.00",
+    "rounding_adjustment": null,
+    "total": "122168.00",
+    "amount_paid": null,
+    "amount_due": null,
+    "payment_terms": "30 days",
+    "confidence": {
+      "supplier_name": 0.98,
+      "invoice_number": 0.97,
+      "issue_date": 0.97,
+      "due_date": 0.97,
+      "currency": 0.99,
+      "line_items": 0.95,
+      "subtotal": 0.98,
+      "tax_total": 0.97,
+      "total": 0.98
+    },
+    "issues": []
+  }
+}

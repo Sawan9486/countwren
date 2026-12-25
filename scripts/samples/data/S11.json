@@ -1,0 +1,95 @@
+{
+  "id": "S11",
+  "filename": "S11-{cafe.slug}-receipt.jpg",
+  "firm": "cafe",
+  "layout": "thermal-receipt",
+  "expectedFlags": ["LOW_CONFIDENCE"],
+  "render": {
+    "time": "12:47"
+  },
+  "extraction": {
+    "document_type": "receipt",
+    "supplier": {
+      "name": "{cafe.name}",
+      "address": "Leeds",
+      "tax_id": "GB 355 0912 74",
+      "country": "GB"
+    },
+    "buyer": {
+      "name": null,
+      "tax_id": null
+    },
+    "invoice_number": "2291",
+    "issue_date": "2026-11-14",
+    "due_date": null,
+    "date_as_printed": "14/11/2026",
+    "currency": "GBP",
+    "amounts_include_tax": true,
+    "line_items": [
+      {
+        "description": "Flat white",
+        "code": null,
+        "quantity": "2",
+        "unit_price": "3.40",
+        "tax_rate": null,
+        "amount": "6.80"
+      },
+      {
+        "description": "Cheese and leek toastie",
+        "code": null,
+        "quantity": "1",
+        "unit_price": "6.95",
+        "tax_rate": null,
+        "amount": "6.95"
+      },
+      {
+        "description": "Lemon drizzle slice",
+        "code": null,
+        "quantity": "2",
+        "unit_price": "3.10",
+        "tax_rate": null,
+        "amount": "6.20"
+      }
+    ],
+    "tax_lines": [
+      {
+        "label": "VAT 20% included",
+        "rate": "20",
+        "taxable_amount": null,
+        "amount": "3.33"
+      }
+    ],
+    "subtotal": null,
+    "discount_total": null,
+    "shipping_total": null,
+    "tax_total": "3.33",
+    "rounding_adjustment": null,
+    "total": "19.95",
+    "amount_paid": "19.95",
+    "amount_due": null,
+    "payment_terms": "Card payment",
+    "confidence": {
+      "supplier_name": 0.93,
+      "invoice_number": 0.92,
+      "issue_date": 0.71,
+      "due_date": 0.92,
+      "currency": 0.94,
+      "line_items": 0.88,
+      "subtotal": 0.93,
+      "tax_total": 0.86,
+      "total": 0.93
+    },
+    "issues": [
+      {
+        "code": "skewed_or_blurred",
+        "field": null,
+        "note": "Photo taken at an angle with a shadow over the top."
+      },
+      {
+        "code": "illegible",
+        "field": null,
+        "note": "The time is partly hidden by a fold."
+      }
+    ]
+  }
+}

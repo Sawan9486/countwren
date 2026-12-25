@@ -1,0 +1,16 @@
+docs
+CLAUDE.md
+.local
+.next
+pnpm-lock.yaml
+public/samples
+scripts/samples/assets
+drizzle
+next-env.d.ts
+test-results
+# Written by pnpm samples:build
+scripts/samples/checksums.json
+src/lib/samples/marks.json
+# Written by pnpm schema:build, byte for byte as it is sent
+src/lib/ai/wire-schema.json
+public/pdf-reader

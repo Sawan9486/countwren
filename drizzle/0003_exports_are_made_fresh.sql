@@ -1,0 +1,1 @@
+ALTER TABLE "exports" DROP COLUMN "blob_key";

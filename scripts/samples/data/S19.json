@@ -1,0 +1,93 @@
+{
+  "id": "S19",
+  "filename": "S19-{transport.slug}-{transport.code}-0583.pdf",
+  "firm": "transport",
+  "layout": "gst-tax-invoice",
+  "expectedFlags": [],
+  "render": {
+    "place": "Maharashtra (27)",
+    "bank": "XXXX XXXX 7743",
+    "email": "dispatch@example.com",
+    "due_as_printed": "19/11/2026"
+  },
+  "extraction": {
+    "document_type": "invoice",
+    "supplier": {
+      "name": "{transport.name}",
+      "address": "Pimpri-Chinchwad, Maharashtra",
+      "tax_id": "27AAJFI2468B1ZX",
+      "country": "IN"
+    },
+    "buyer": {
+      "name": "{interiors.name}",
+      "tax_id": "27AAQFS5678M1Z2"
+    },
+    "invoice_number": "{transport.code}-0583",
+    "issue_date": "2026-11-04",
+    "due_date": "2026-11-19",
+    "date_as_printed": "04/11/2026",
+    "currency": "INR",
+    "amounts_include_tax": false,
+    "line_items": [
+      {
+        "description": "Tempo hire, Pune local, 1 trip",
+        "code": "996791",
+        "quantity": "1",
+        "unit_price": "2800.00",
+        "tax_rate": "18",
+        "amount": "2800.00"
+      },
+      {
+        "description": "Loading and unloading labour",
+        "code": "996719",
+        "quantity": "4",
+        "unit_price": "350.00",
+        "tax_rate": "18",
+        "amount": "1400.00"
+      },
+      {
+        "description": "Toll and parking",
+        "code": "996791",
+        "quantity": "1",
+        "unit_price": "260.00",
+        "tax_rate": "18",
+        "amount": "260.00"
+      }
+    ],
+    "tax_lines": [
+      {
+        "label": "CGST 9%",
+        "rate": "9",
+        "taxable_amount": "4460.00",
+        "amount": "401.40"
+      },
+      {
+        "label": "SGST 9%",
+        "rate": "9",
+        "taxable_amount": "4460.00",
+        "amount": "401.40"
+      }
+    ],
+    "subtotal": "4460.00",
+    "discount_total": null,
+    "shipping_total": null,
+    "tax_total": "802.80",
+    "rounding_adjustment": "0.20",
+    "total": "5263.00",
+    "amount_paid": null,
+    "amount_due": null,
+    "payment_terms": null,
+    "confidence": {
+      "supplier_name": 0.98,
+      "invoice_number": 0.97,
+      "issue_date": 0.97,
+      "due_date": 0.97,
+      "currency": 0.99,
+      "line_items": 0.95,
+      "subtotal": 0.98,
+      "tax_total": 0.97,
+      "total": 0.98
+    },
+    "issues": []
+  }
+}

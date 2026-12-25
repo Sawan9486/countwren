@@ -1,0 +1,68 @@
+{
+  "id": "S13",
+  "filename": "S13-{parcels.slug}-delivery-note.pdf",
+  "firm": "parcels",
+  "layout": "delivery-note",
+  "expectedFlags": ["NOT_AN_INVOICE"],
+  "render": {
+    "signed": "J. Ashworth",
+    "note": "9 parcels collected from {pottery.name}"
+  },
+  "extraction": {
+    "document_type": "other",
+    "supplier": {
+      "name": "{parcels.name}",
+      "address": null,
+      "tax_id": "GB 402 8817 63",
+      "country": "GB"
+    },
+    "buyer": {
+      "name": "{pottery.name}",
+      "tax_id": null
+    },
+    "invoice_number": "DN-55810",
+    "issue_date": "2026-11-07",
+    "due_date": null,
+    "date_as_printed": "07/11/2026",
+    "currency": null,
+    "amounts_include_tax": false,
+    "line_items": [
+      {
+        "description": "Next-day parcel, up to 10 kg",
+        "code": null,
+        "quantity": "9",
+        "unit_price": null,
+        "tax_rate": null,
+        "amount": null
+      }
+    ],
+    "tax_lines": [],
+    "subtotal": null,
+    "discount_total": null,
+    "shipping_total": null,
+    "tax_total": null,
+    "rounding_adjustment": null,
+    "total": null,
+    "amount_paid": null,
+    "amount_due": null,
+    "payment_terms": null,
+    "confidence": {
+      "supplier_name": 0.98,
+      "invoice_number": 0.97,
+      "issue_date": 0.97,
+      "due_date": 0.97,
+      "currency": 0.99,
+      "line_items": 0.95,
+      "subtotal": 0.98,
+      "tax_total": 0.97,
+      "total": 0.98
+    },
+    "issues": [
+      {
+        "code": "not_an_invoice",
+        "field": null,
+        "note": "Delivery note without prices."
+      }
+    ]
+  }
+}

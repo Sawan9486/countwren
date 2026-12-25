@@ -1,0 +1,74 @@
+{
+  "id": "S16",
+  "filename": "S16-{tiffin.slug}-receipt.jpg",
+  "firm": "tiffin",
+  "layout": "thermal-receipt",
+  "expectedFlags": [],
+  "render": {
+    "time": "13:05"
+  },
+  "extraction": {
+    "document_type": "receipt",
+    "supplier": {
+      "name": "{tiffin.name}",
+      "address": "Pune, Maharashtra",
+      "tax_id": "27ACZPK1357R1Z6",
+      "country": "IN"
+    },
+    "buyer": {
+      "name": "{interiors.name}",
+      "tax_id": "27AAQFS5678M1Z2"
+    },
+    "invoice_number": "{tiffin.code}-7720",
+    "issue_date": "2026-11-11",
+    "due_date": null,
+    "date_as_printed": "11-11-2026",
+    "currency": "INR",
+    "amounts_include_tax": false,
+    "line_items": [
+      {
+        "description": "Veg thali (office lunch)",
+        "code": null,
+        "quantity": "12",
+        "unit_price": "140.00",
+        "tax_rate": null,
+        "amount": "1680.00"
+      }
+    ],
+    "tax_lines": [
+      {
+        "label": "CGST 2.5%",
+        "rate": "2.5",
+        "taxable_amount": null,
+        "amount": "42.00"
+      },
+      {
+        "label": "SGST 2.5%",
+        "rate": "2.5",
+        "taxable_amount": null,
+        "amount": "42.00"
+      }
+    ],
+    "subtotal": "1680.00",
+    "discount_total": null,
+    "shipping_total": null,
+    "tax_total": "84.00",
+    "rounding_adjustment": null,
+    "total": "1764.00",
+    "amount_paid": "1764.00",
+    "amount_due": null,
+    "payment_terms": "UPI",
+    "confidence": {
+      "supplier_name": 0.97,
+      "invoice_number": 0.96,
+      "issue_date": 0.96,
+      "due_date": 0.96,
+      "currency": 0.98,
+      "line_items": 0.94,
+      "subtotal": 0.97,
+      "tax_total": 0.96,
+      "total": 0.97
+    },
+    "issues": []
+  }
+}

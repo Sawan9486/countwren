@@ -1,0 +1,94 @@
+{
+  "id": "S12",
+  "filename": "S12-{electrician.slug}-{electrician.code}-7781.pdf",
+  "firm": "electrician",
+  "layout": "classic-table",
+  "expectedFlags": ["DUE_BEFORE_ISSUE"],
+  "render": {
+    "bank": "XXXX 6402",
+    "email": "office@example.com",
+    "due_as_printed": "4 November 2026"
+  },
+  "extraction": {
+    "document_type": "invoice",
+    "supplier": {
+      "name": "{electrician.name}",
+      "address": null,
+      "tax_id": "GB 268 7731 09",
+      "country": "GB"
+    },
+    "buyer": {
+      "name": "{pottery.name}",
+      "tax_id": null
+    },
+    "invoice_number": "{electrician.code}-7781",
+    "issue_date": "2026-11-18",
+    "due_date": "2026-11-04",
+    "date_as_printed": "18 November 2026",
+    "currency": "GBP",
+    "amounts_include_tax": false,
+    "line_items": [
+      {
+        "description": "Kiln socket installation (hours)",
+        "code": null,
+        "quantity": "3",
+        "unit_price": "48.00",
+        "tax_rate": "20",
+        "amount": "144.00"
+      },
+      {
+        "description": "32 A isolator switch",
+        "code": null,
+        "quantity": "1",
+        "unit_price": "38.50",
+        "tax_rate": "20",
+        "amount": "38.50"
+      },
+      {
+        "description": "6 mm twin and earth cable (m)",
+        "code": null,
+        "quantity": "10",
+        "unit_price": "3.20",
+        "tax_rate": "20",
+        "amount": "32.00"
+      },
+      {
+        "description": "Discount 10% on labour",
+        "code": null,
+        "quantity": "1",
+        "unit_price": "-14.40",
+        "tax_rate": "20",
+        "amount": "-14.40"
+      }
+    ],
+    "tax_lines": [
+      {
+        "label": "VAT 20%",
+        "rate": "20",
+        "taxable_amount": "200.10",
+        "amount": "40.02"
+      }
+    ],
+    "subtotal": "200.10",
+    "discount_total": null,
+    "shipping_total": null,
+    "tax_total": "40.02",
+    "rounding_adjustment": null,
+    "total": "240.12",
+    "amount_paid": null,
+    "amount_due": null,
+    "payment_terms": "Payment due by date shown",
+    "confidence": {
+      "supplier_name": 0.98,
+      "invoice_number": 0.97,
+      "issue_date": 0.97,
+      "due_date": 0.97,
+      "currency": 0.99,
+      "line_items": 0.95,
+      "subtotal": 0.98,
+      "tax_total": 0.97,
+      "total": 0.98
+    },
+    "issues": []
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "sampleId": "S17",
+  "sha256": "ed83018b910d8cbe7b475debdae0ef6884ffc58cc08f846486cc48bc5bcb4d89",
+  "filename": "S17-{ironmonger.slug}-bill-2318.jpg",
+  "effort": "medium",
+  "model": "claude-opus-5-6",
+  "stopReason": "end_turn",
+  "durationMs": 8200,
+  "usage": {
+    "input_tokens": 2600,
+    "output_tokens": 2000,
+    "cache_read_input_tokens": 2500,
+    "cache_creation_input_tokens": 0
+  },
+  "output": {
+    "document_type": "invoice",
+    "supplier": {
+      "name": "{ironmonger.name}",
+      "address": "Pune, Maharashtra",
+      "tax_id": null,
+      "country": "IN"
+    },
+    "buyer": {
+      "name": "{interiors.short}",
+      "tax_id": null
+    },
+    "invoice_number": "2318",
+    "issue_date": "2026-11-13",
+    "due_date": null,
+    "date_as_printed": "13/11/26",
+    "currency": "INR",
+    "amounts_include_tax": false,
+    "line_items": [
+      {
+        "description": "Drawer channel 18\" (pair)",
+        "code": null,
+        "quantity": "8",
+        "unit_price": "285",
+        "tax_rate": null,
+        "amount": "2280"
+      },
+      {
+        "description": "Cabinet hinge",
+        "code": null,
+        "quantity": "24",
+        "unit_price": "45",
+        "tax_rate": null,
+        "amount": "1080"
+      },
+      {
+        "description": "Wood screws (box)",
+        "code": null,
+        "quantity": "3",
+        "unit_price": "120",
+        "tax_rate": null,
+        "amount": "360"
+      },
+      {
+        "description": "Wood adhesive 1 kg",
+        "code": null,
+        "quantity": "2",
+        "unit_price": "390",
+        "tax_rate": null,
+        "amount": "780"
+      }
+    ],
+    "tax_lines": [],
+    "subtotal": null,
+    "discount_total": null,
+    "shipping_total": null,
+    "tax_total": null,
+    "rounding_adjustment": null,
+    "total": "4500",
+    "amount_paid": null,
+    "amount_due": null,
+    "payment_terms": null,
+    "confidence": {
+      "supplier_name": 0.96,
+      "invoice_number": 0.96,
+      "issue_date": 0.88,
+      "due_date": 0.95,
+      "currency": 0.95,
+      "line_items": 0.58,
+      "subtotal": 0.95,
+      "tax_total": 0.95,
+      "total": 0.62
+    },
+    "issues": [
+      {
+        "code": "handwritten",
+        "field": "line_items",
+        "note": "The date, the customer, every row and the total are written by hand. The 8 in row 1 has an open top."
+      },
+      {
+        "code": "crossed_out",
+        "field": "total",
+        "note": "4,050 is crossed out beside the total. 4,500 is written as the final amount."
+      }
+    ]
+  }
+}

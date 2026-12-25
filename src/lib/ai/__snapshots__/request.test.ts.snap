@@ -1,0 +1,269 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`the JSON Schema > the saved file is up to date (pnpm schema:build) 1`] = `
+{
+  "additionalProperties": false,
+  "properties": {
+    "amount_due": {
+      "type": "string",
+    },
+    "amount_paid": {
+      "type": "string",
+    },
+    "amounts_include_tax": {
+      "type": "boolean",
+    },
+    "buyer": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string",
+        },
+        "tax_id": {
+          "type": "string",
+        },
+      },
+      "required": [
+        "name",
+        "tax_id",
+      ],
+      "type": "object",
+    },
+    "confidence": {
+      "additionalProperties": false,
+      "properties": {
+        "currency": {
+          "type": "number",
+        },
+        "due_date": {
+          "type": "number",
+        },
+        "invoice_number": {
+          "type": "number",
+        },
+        "issue_date": {
+          "type": "number",
+        },
+        "line_items": {
+          "type": "number",
+        },
+        "subtotal": {
+          "type": "number",
+        },
+        "supplier_name": {
+          "type": "number",
+        },
+        "tax_total": {
+          "type": "number",
+        },
+        "total": {
+          "type": "number",
+        },
+      },
+      "required": [
+        "supplier_name",
+        "invoice_number",
+        "issue_date",
+        "due_date",
+        "currency",
+        "line_items",
+        "subtotal",
+        "tax_total",
+        "total",
+      ],
+      "type": "object",
+    },
+    "currency": {
+      "type": "string",
+    },
+    "date_as_printed": {
+      "type": "string",
+    },
+    "discount_total": {
+      "type": "string",
+    },
+    "document_type": {
+      "enum": [
+        "invoice",
+        "receipt",
+        "credit_note",
+        "other",
+      ],
+      "type": "string",
+    },
+    "due_date": {
+      "type": "string",
+    },
+    "invoice_number": {
+      "type": "string",
+    },
+    "issue_date": {
+      "type": "string",
+    },
+    "issues": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "code": {
+            "enum": [
+              "illegible",
+              "handwritten",
+              "crossed_out",
+              "ambiguous_date",
+              "missing_field",
+              "not_an_invoice",
+              "multiple_currencies",
+              "partial_page",
+              "skewed_or_blurred",
+              "other",
+            ],
+            "type": "string",
+          },
+          "field": {
+            "type": "string",
+          },
+          "note": {
+            "type": "string",
+          },
+        },
+        "required": [
+          "code",
+          "field",
+          "note",
+        ],
+        "type": "object",
+      },
+      "type": "array",
+    },
+    "line_items": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "amount": {
+            "type": "string",
+          },
+          "code": {
+            "type": "string",
+          },
+          "description": {
+            "type": "string",
+          },
+          "quantity": {
+            "type": "string",
+          },
+          "tax_rate": {
+            "type": "string",
+          },
+          "unit_price": {
+            "type": "string",
+          },
+        },
+        "required": [
+          "description",
+          "code",
+          "quantity",
+          "unit_price",
+          "tax_rate",
+          "amount",
+        ],
+        "type": "object",
+      },
+      "type": "array",
+    },
+    "payment_terms": {
+      "type": "string",
+    },
+    "rounding_adjustment": {
+      "type": "string",
+    },
+    "shipping_total": {
+      "type": "string",
+    },
+    "subtotal": {
+      "type": "string",
+    },
+    "supplier": {
+      "additionalProperties": false,
+      "properties": {
+        "address": {
+          "type": "string",
+        },
+        "country": {
+          "type": "string",
+        },
+        "name": {
+          "type": "string",
+        },
+        "tax_id": {
+          "type": "string",
+        },
+      },
+      "required": [
+        "name",
+        "address",
+        "tax_id",
+        "country",
+      ],
+      "type": "object",
+    },
+    "tax_lines": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "amount": {
+            "type": "string",
+          },
+          "label": {
+            "type": "string",
+          },
+          "rate": {
+            "type": "string",
+          },
+          "taxable_amount": {
+            "type": "string",
+          },
+        },
+        "required": [
+          "label",
+          "rate",
+          "taxable_amount",
+          "amount",
+        ],
+        "type": "object",
+      },
+      "type": "array",
+    },
+    "tax_total": {
+      "type": "string",
+    },
+    "total": {
+      "type": "string",
+    },
+  },
+  "required": [
+    "document_type",
+    "supplier",
+    "buyer",
+    "invoice_number",
+    "issue_date",
+    "due_date",
+    "date_as_printed",
+    "currency",
+    "amounts_include_tax",
+    "line_items",
+    "tax_lines",
+    "subtotal",
+    "discount_total",
+    "shipping_total",
+    "tax_total",
+    "rounding_adjustment",
+    "total",
+    "amount_paid",
+    "amount_due",
+    "payment_terms",
+    "confidence",
+    "issues",
+  ],
+  "type": "object",
+}
+`;

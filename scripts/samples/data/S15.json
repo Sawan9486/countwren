@@ -1,0 +1,87 @@
+{
+  "id": "S15",
+  "filename": "S15-{cloud.slug}-{cloud.code}-10877.pdf",
+  "firm": "cloud",
+  "layout": "gst-tax-invoice",
+  "expectedFlags": [],
+  "render": {
+    "place": "Maharashtra (27)",
+    "bank": "XXXX XXXX 9154",
+    "email": "billing@example.com",
+    "due_as_printed": "15 Nov 2026"
+  },
+  "extraction": {
+    "document_type": "invoice",
+    "supplier": {
+      "name": "{cloud.name}",
+      "address": "Bengaluru, Karnataka",
+      "tax_id": "29AAHCT4321Q1Z7",
+      "country": "IN"
+    },
+    "buyer": {
+      "name": "{interiors.name}",
+      "tax_id": "27AAQFS5678M1Z2"
+    },
+    "invoice_number": "{cloud.code}/INV/2026/10877",
+    "issue_date": "2026-11-01",
+    "due_date": "2026-11-15",
+    "date_as_printed": "01 Nov 2026",
+    "currency": "INR",
+    "amounts_include_tax": false,
+    "line_items": [
+      {
+        "description": "Business email, 10 users x 1 month",
+        "code": "998315",
+        "quantity": "10",
+        "unit_price": "125.00",
+        "tax_rate": "18",
+        "amount": "1250.00"
+      },
+      {
+        "description": "Cloud storage 1 TB, monthly",
+        "code": "998315",
+        "quantity": "1",
+        "unit_price": "1499.00",
+        "tax_rate": "18",
+        "amount": "1499.00"
+      },
+      {
+        "description": "Migration and setup",
+        "code": "998313",
+        "quantity": "1",
+        "unit_price": "2000.00",
+        "tax_rate": "18",
+        "amount": "2000.00"
+      }
+    ],
+    "tax_lines": [
+      {
+        "label": "IGST 18%",
+        "rate": "18",
+        "taxable_amount": "4749.00",
+        "amount": "854.82"
+      }
+    ],
+    "subtotal": "4749.00",
+    "discount_total": null,
+    "shipping_total": null,
+    "tax_total": "854.82",
+    "rounding_adjustment": "0.18",
+    "total": "5604.00",
+    "amount_paid": null,
+    "amount_due": null,
+    "payment_terms": null,
+    "confidence": {
+      "supplier_name": 0.98,
+      "invoice_number": 0.97,
+      "issue_date": 0.97,
+      "due_date": 0.97,
+      "currency": 0.99,
+      "line_items": 0.95,
+      "subtotal": 0.98,
+      "tax_total": 0.97,
+      "total": 0.98
+    },
+    "issues": []
+  }
+}

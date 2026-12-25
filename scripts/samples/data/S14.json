@@ -1,0 +1,93 @@
+{
+  "id": "S14",
+  "filename": "S14-{printer.slug}-{printer.code}-0412.pdf",
+  "firm": "printer",
+  "layout": "gst-tax-invoice",
+  "expectedFlags": [],
+  "render": {
+    "place": "Maharashtra (27)",
+    "bank": "XXXX XXXX 3307",
+    "email": "press@example.com",
+    "due_as_printed": "21-11-2026"
+  },
+  "extraction": {
+    "document_type": "invoice",
+    "supplier": {
+      "name": "{printer.name}",
+      "address": "Pune, Maharashtra",
+      "tax_id": "27ABKPK1234F1Z9",
+      "country": "IN"
+    },
+    "buyer": {
+      "name": "{interiors.name}",
+      "tax_id": "27AAQFS5678M1Z2"
+    },
+    "invoice_number": "{printer.code}/26-27/0412",
+    "issue_date": "2026-11-06",
+    "due_date": "2026-11-21",
+    "date_as_printed": "06-11-2026",
+    "currency": "INR",
+    "amounts_include_tax": false,
+    "line_items": [
+      {
+        "description": "Tri-fold brochure A4",
+        "code": "4911",
+        "quantity": "500",
+        "unit_price": "14.00",
+        "tax_rate": "18",
+        "amount": "7000.00"
+      },
+      {
+        "description": "Visiting cards",
+        "code": "4911",
+        "quantity": "1000",
+        "unit_price": "1.20",
+        "tax_rate": "18",
+        "amount": "1200.00"
+      },
+      {
+        "description": "Flex banner 6 x 3 ft",
+        "code": "4911",
+        "quantity": "2",
+        "unit_price": "950.00",
+        "tax_rate": "18",
+        "amount": "1900.00"
+      }
+    ],
+    "tax_lines": [
+      {
+        "label": "CGST 9%",
+        "rate": "9",
+        "taxable_amount": "10100.00",
+        "amount": "909.00"
+      },
+      {
+        "label": "SGST 9%",
+        "rate": "9",
+        "taxable_amount": "10100.00",
+        "amount": "909.00"
+      }
+    ],
+    "subtotal": "10100.00",
+    "discount_total": null,
+    "shipping_total": null,
+    "tax_total": "1818.00",
+    "rounding_adjustment": null,
+    "total": "11918.00",
+    "amount_paid": null,
+    "amount_due": null,
+    "payment_terms": "15 days",
+    "confidence": {
+      "supplier_name": 0.98,
+      "invoice_number": 0.97,
+      "issue_date": 0.97,
+      "due_date": 0.97,
+      "currency": 0.99,
+      "line_items": 0.95,
+      "subtotal": 0.98,
+      "tax_total": 0.97,
+      "total": 0.98
+    },
+    "issues": []
+  }
+}

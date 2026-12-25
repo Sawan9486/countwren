@@ -1,0 +1,107 @@
+{
+ "S01": {
+  "path": "public/samples/S01-larkmoor-LWF-10482.pdf",
+  "pages": 2,
+  "sha256": "f0d4f8f1c984fb463324033274b4e9b44e260e9569a79aac36a1d6f319963a66"
+ },
+ "S02": {
+  "path": "public/samples/S02-tallgrass-2026-0917.pdf",
+  "pages": 1,
+  "sha256": "f853057a63cb8c623908d7c06ce649747774123e808754f270630176e0e3e820"
+ },
+ "S03": {
+  "path": "public/samples/S03-redbud-RCL-3391.pdf",
+  "pages": 1,
+  "sha256": "68c086e554b3fd02d20425aed50a3a4fadb97a76c45ceab856fafdb3d0e590ea"
+ },
+ "S04": {
+  "path": "public/samples/S04-ferncastle-FH-88210.pdf",
+  "pages": 1,
+  "sha256": "a75177bb95d77a717c9ea8156241ccbcba5caddfe2a48e0b07e5d6c61e3b2c13"
+ },
+ "S05": {
+  "path": "public/samples/S05-ferncastle-FH-88210-copy.pdf",
+  "pages": 1,
+  "sha256": "88831fa28e420c360dac30ddb79221996709a303c3482be85970276dfd793b35"
+ },
+ "S06": {
+  "path": "public/samples/S06-mesquite-row-receipt.jpg",
+  "pages": 1,
+  "sha256": "2c3c59ce9c8609c523b25606d3292fefa1595253b0489f08626bb0e98b79f4a2"
+ },
+ "S07": {
+  "path": "public/samples/S07-hollis-pike-HPS-0412.pdf",
+  "pages": 1,
+  "sha256": "e78266516288041c0d8cc61dfe18329c1b0fe33598e00b62125e47115ea7069a"
+ },
+ "S08": {
+  "path": "public/samples/S08-harrow-finch-HF-24117.pdf",
+  "pages": 1,
+  "sha256": "713df95ae8acbd548d3ea6d4533000e6af9a9e5dc6d0e4e0dad44ae0d16e2514"
+ },
+ "S09": {
+  "path": "public/samples/S09-wrenfield-WC-2026-1183.pdf",
+  "pages": 1,
+  "sha256": "3837525b8e3dae31cc0ad5e10491157ec5c63bd8d4680cc4b4a017097fbcb808"
+ },
+ "S10": {
+  "path": "public/samples/S10-ashby-moor-AMC-50973.pdf",
+  "pages": 1,
+  "sha256": "a8039be9f784b76088ec41f7d83ce538e4afaace0376ac28d24c2fe593a4a829"
+ },
+ "S11": {
+  "path": "public/samples/S11-tin-lid-receipt.jpg",
+  "pages": 1,
+  "sha256": "7dc293858b6d17295bb781463aaf66ab7100d9559644f4e961e47b583ad0d74b"
+ },
+ "S12": {
+  "path": "public/samples/S12-calder-wye-CW-7781.pdf",
+  "pages": 1,
+  "sha256": "d24c5054aa2b50347952b99f99c692720270bb98122f508ea1a4c2fe63a19b18"
+ },
+ "S13": {
+  "path": "public/samples/S13-wrenfield-delivery-note.pdf",
+  "pages": 1,
+  "sha256": "a62c331054d6e8033352bca10c407c0b93cd8486c85ede62190b5893505ca93c"
+ },
+ "S14": {
+  "path": "public/samples/S14-kesar-bagh-KBP-0412.pdf",
+  "pages": 1,
+  "sha256": "253cbc745627afa30823658fd463d61bdd76eb0f559d21f38e004a1a45558a5a"
+ },
+ "S15": {
+  "path": "public/samples/S15-tungabhadra-TGC-10877.pdf",
+  "pages": 1,
+  "sha256": "d02deb475a3e005a0801fb5690138a8f013fdd87da600abbc7ebde802797490d"
+ },
+ "S16": {
+  "path": "public/samples/S16-neemleaf-tiffin-receipt.jpg",
+  "pages": 1,
+  "sha256": "2988cf9aa8a96216b552c01f14c9d2488b3b6660b47802996c25e2e03694bbc4"
+ },
+ "S17": {
+  "path": "public/samples/S17-tarangdeep-bill-2318.jpg",
+  "pages": 1,
+  "sha256": "ed83018b910d8cbe7b475debdae0ef6884ffc58cc08f846486cc48bc5bcb4d89"
+ },
+ "S17-scan": {
+  "path": "e2e/fixtures/S17-scan.pdf",
+  "pages": 1,
+  "sha256": "1441c11dc490461951d3398d4b021e230cc4065ea5293511b5a4f50ff8d9d2a4"
+ },
+ "S18": {
+  "path": "public/samples/S18-deccan-loom-DLF-1127.pdf",
+  "pages": 1,
+  "sha256": "84a1e80d3c7d3d3e65ef93b4411eb24b122552ec5f9fc9f800c02bc4d89dab5e"
+ },
+ "S19": {
+  "path": "public/samples/S19-indrayani-IND-0583.pdf",
+  "pages": 1,
+  "sha256": "69fd2f9cff4bd382fb4d55fbe1a4638f89fb6e361cf8351f1fe8a93e217d0278"
+ },
+ "injection-invoice": {
+  "path": "e2e/fixtures/injection-invoice.pdf",
+  "pages": 1,
+  "sha256": "a5962cc1ddaa0801ee037eecf3b64237b0157c83586bac82b54f9b6b9dab3610"
+ }
+}

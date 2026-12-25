@@ -1,0 +1,71 @@
+{
+  "id": "S05",
+  "filename": "S05-{hosting.slug}-{hosting.code}-88210-copy.pdf",
+  "firm": "hosting",
+  "layout": "saas",
+  "expectedFlags": ["DUPLICATE_NUMBER"],
+  "render": {
+    "email": "billing@example.com",
+    "stamp": "COPY: PAYMENT REMINDER",
+    "footer": "Re-sent 2026-11-20"
+  },
+  "extraction": {
+    "document_type": "invoice",
+    "supplier": {
+      "name": "{hosting.name}",
+      "address": "Denver, CO",
+      "tax_id": "00-3307719",
+      "country": "US"
+    },
+    "buyer": {
+      "name": "{florist.name}",
+      "tax_id": null
+    },
+    "invoice_number": "{hosting.code}-88210",
+    "issue_date": "2026-11-01",
+    "due_date": null,
+    "date_as_printed": "November 1, 2026",
+    "currency": "USD",
+    "amounts_include_tax": false,
+    "line_items": [
+      {
+        "description": "Shop plan, monthly (Nov 2026)",
+        "code": null,
+        "quantity": "1",
+        "unit_price": "24.00",
+        "tax_rate": null,
+        "amount": "24.00"
+      },
+      {
+        "description": "Domain renewal, 1 year (junipervine.example)",
+        "code": null,
+        "quantity": "1",
+        "unit_price": "18.00",
+        "tax_rate": null,
+        "amount": "18.00"
+      }
+    ],
+    "tax_lines": [],
+    "subtotal": "42.00",
+    "discount_total": null,
+    "shipping_total": null,
+    "tax_total": "0.00",
+    "rounding_adjustment": null,
+    "total": "42.00",
+    "amount_paid": "42.00",
+    "amount_due": "0.00",
+    "payment_terms": "Paid by card ending 4242 on 2026-11-01",
+    "confidence": {
+      "supplier_name": 0.98,
+      "invoice_number": 0.97,
+      "issue_date": 0.97,
+      "due_date": 0.97,
+      "currency": 0.99,
+      "line_items": 0.95,
+      "subtotal": 0.98,
+      "tax_total": 0.97,
+      "total": 0.98
+    },
+    "issues": []
+  }
+}

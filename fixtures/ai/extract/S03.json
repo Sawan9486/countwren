@@ -1,0 +1,161 @@
+{
+  "sampleId": "S03",
+  "sha256": "68c086e554b3fd02d20425aed50a3a4fadb97a76c45ceab856fafdb3d0e590ea",
+  "filename": "S03-{courier.slug}-{courier.code}-3391.pdf",
+  "effort": "medium",
+  "model": "claude-opus-5-6",
+  "stopReason": "end_turn",
+  "durationMs": 9400,
+  "usage": {
+    "input_tokens": 2500,
+    "output_tokens": 2400,
+    "cache_read_input_tokens": 2500,
+    "cache_creation_input_tokens": 0
+  },
+  "output": {
+    "document_type": "invoice",
+    "supplier": {
+      "name": "{courier.name}",
+      "address": "Austin, TX",
+      "tax_id": "00-8871240",
+      "country": "US"
+    },
+    "buyer": {
+      "name": "{florist.name}",
+      "tax_id": null
+    },
+    "invoice_number": "{courier.code}-3391",
+    "issue_date": "2026-11-16",
+    "due_date": "2026-11-30",
+    "date_as_printed": "11/16/2026",
+    "currency": "USD",
+    "amounts_include_tax": false,
+    "line_items": [
+      {
+        "description": "Zone A deliveries, 1–5 Nov",
+        "code": null,
+        "quantity": "14",
+        "unit_price": "9.50",
+        "tax_rate": null,
+        "amount": "133.00"
+      },
+      {
+        "description": "Zone B deliveries, 1–5 Nov",
+        "code": null,
+        "quantity": "9",
+        "unit_price": "13.00",
+        "tax_rate": null,
+        "amount": "117.00"
+      },
+      {
+        "description": "Zone C deliveries, 1–5 Nov",
+        "code": null,
+        "quantity": "4",
+        "unit_price": "18.00",
+        "tax_rate": null,
+        "amount": "72.00"
+      },
+      {
+        "description": "Same-day rush, 1–5 Nov",
+        "code": null,
+        "quantity": "3",
+        "unit_price": "22.00",
+        "tax_rate": null,
+        "amount": "66.00"
+      },
+      {
+        "description": "Zone A deliveries, 6–10 Nov",
+        "code": null,
+        "quantity": "16",
+        "unit_price": "9.50",
+        "tax_rate": null,
+        "amount": "152.00"
+      },
+      {
+        "description": "Zone B deliveries, 6–10 Nov",
+        "code": null,
+        "quantity": "8",
+        "unit_price": "13.00",
+        "tax_rate": null,
+        "amount": "104.00"
+      },
+      {
+        "description": "Zone C deliveries, 6–10 Nov",
+        "code": null,
+        "quantity": "2",
+        "unit_price": "18.00",
+        "tax_rate": null,
+        "amount": "36.00"
+      },
+      {
+        "description": "Zone A deliveries, 11–15 Nov",
+        "code": null,
+        "quantity": "12",
+        "unit_price": "9.50",
+        "tax_rate": null,
+        "amount": "114.00"
+      },
+      {
+        "description": "Zone B deliveries, 11–15 Nov",
+        "code": null,
+        "quantity": "7",
+        "unit_price": "13.00",
+        "tax_rate": null,
+        "amount": "91.00"
+      },
+      {
+        "description": "Wedding run (flat rate), 14 Nov",
+        "code": null,
+        "quantity": "1",
+        "unit_price": "85.00",
+        "tax_rate": null,
+        "amount": "85.00"
+      },
+      {
+        "description": "Wait time, per 15 min",
+        "code": null,
+        "quantity": "2",
+        "unit_price": "7.50",
+        "tax_rate": null,
+        "amount": "15.00"
+      },
+      {
+        "description": "Same-day rush, 11–15 Nov",
+        "code": null,
+        "quantity": "1",
+        "unit_price": "22.00",
+        "tax_rate": null,
+        "amount": "22.00"
+      }
+    ],
+    "tax_lines": [
+      {
+        "label": "Sales tax",
+        "rate": null,
+        "taxable_amount": null,
+        "amount": "0.00"
+      }
+    ],
+    "subtotal": "1070.00",
+    "discount_total": null,
+    "shipping_total": null,
+    "tax_total": "0.00",
+    "rounding_adjustment": null,
+    "total": "1070.00",
+    "amount_paid": null,
+    "amount_due": "1070.00",
+    "payment_terms": "Net 14",
+    "confidence": {
+      "supplier_name": 0.98,
+      "invoice_number": 0.98,
+      "issue_date": 0.97,
+      "due_date": 0.97,
+      "currency": 0.98,
+      "line_items": 0.97,
+      "subtotal": 0.97,
+      "tax_total": 0.96,
+      "total": 0.98
+    },
+    "issues": []
+  }
+}

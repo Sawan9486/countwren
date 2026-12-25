@@ -1,0 +1,14 @@
+docs/
+CLAUDE.md
+.local/
+node_modules/
+.next/
+.env*
+!.env.example
+next-env.d.ts
+*.tsbuildinfo
+test-results/
+playwright-report/
+
+# Copied from the PDF library when the app is built
+/public/pdf-reader/

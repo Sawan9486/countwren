@@ -1,0 +1,85 @@
+{
+  "id": "S07",
+  "filename": "S07-{signs.slug}-{signs.code}-0412.pdf",
+  "firm": "signs",
+  "layout": "modern-minimal",
+  "expectedFlags": [],
+  "render": {
+    "note": "Deposit received with thanks",
+    "email": "shop@example.com"
+  },
+  "extraction": {
+    "document_type": "invoice",
+    "supplier": {
+      "name": "{signs.name}",
+      "address": "Austin, TX",
+      "tax_id": "00-9902137",
+      "country": "US"
+    },
+    "buyer": {
+      "name": "{florist.name}",
+      "tax_id": null
+    },
+    "invoice_number": "{signs.code}-0412",
+    "issue_date": "2026-11-04",
+    "due_date": null,
+    "date_as_printed": "11/04/2026",
+    "currency": "USD",
+    "amounts_include_tax": false,
+    "line_items": [
+      {
+        "description": "A-frame chalkboard sign",
+        "code": null,
+        "quantity": "1",
+        "unit_price": "145.00",
+        "tax_rate": null,
+        "amount": "145.00"
+      },
+      {
+        "description": "Vinyl window lettering",
+        "code": null,
+        "quantity": "1",
+        "unit_price": "220.00",
+        "tax_rate": null,
+        "amount": "220.00"
+      },
+      {
+        "description": "Installation labor (hours)",
+        "code": null,
+        "quantity": "2",
+        "unit_price": "65.00",
+        "tax_rate": null,
+        "amount": "130.00"
+      }
+    ],
+    "tax_lines": [
+      {
+        "label": "Sales tax 8.25%",
+        "rate": "8.25",
+        "taxable_amount": null,
+        "amount": "40.84"
+      }
+    ],
+    "subtotal": "495.00",
+    "discount_total": null,
+    "shipping_total": null,
+    "tax_total": "40.84",
+    "rounding_adjustment": null,
+    "total": "535.84",
+    "amount_paid": "200.00",
+    "amount_due": "335.84",
+    "payment_terms": "Balance due on installation",
+    "confidence": {
+      "supplier_name": 0.98,
+      "invoice_number": 0.97,
+      "issue_date": 0.97,
+      "due_date": 0.97,
+      "currency": 0.99,
+      "line_items": 0.95,
+      "subtotal": 0.98,
+      "tax_total": 0.97,
+      "total": 0.98
+    },
+    "issues": []
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "S09",
+  "filename": "S09-{parcels.slug}-{parcels.code}-2026-1183.pdf",
+  "firm": "parcels",
+  "layout": "classic-table",
+  "expectedFlags": [],
+  "render": {
+    "bank": "XXXX 2096",
+    "email": "billing@example.com",
+    "due_as_printed": "21/11/2026"
+  },
+  "extraction": {
+    "document_type": "invoice",
+    "supplier": {
+      "name": "{parcels.name}",
+      "address": null,
+      "tax_id": "GB 402 8817 63",
+      "country": "GB"
+    },
+    "buyer": {
+      "name": "{pottery.name}",
+      "tax_id": null
+    },
+    "invoice_number": "{parcels.code}/2026/1183",
+    "issue_date": "2026-11-07",
+    "due_date": "2026-11-21",
+    "date_as_printed": "07/11/2026",
+    "currency": "GBP",
+    "amounts_include_tax": false,
+    "line_items": [
+      {
+        "description": "Next-day parcel, up to 10 kg",
+        "code": null,
+        "quantity": "9",
+        "unit_price": "8.95",
+        "tax_rate": "20",
+        "amount": "80.55"
+      },
+      {
+        "description": "Fragile handling surcharge",
+        "code": null,
+        "quantity": "9",
+        "unit_price": "2.50",
+        "tax_rate": "20",
+        "amount": "22.50"
+      },
+      {
+        "description": "Saturday delivery",
+        "code": null,
+        "quantity": "1",
+        "unit_price": "12.00",
+        "tax_rate": "20",
+        "amount": "12.00"
+      },
+      {
+        "description": "Fuel surcharge",
+        "code": null,
+        "quantity": "1",
+        "unit_price": "6.21",
+        "tax_rate": "20",
+        "amount": "6.21"
+      }
+    ],
+    "tax_lines": [
+      {
+        "label": "VAT 20%",
+        "rate": "20",
+        "taxable_amount": "121.26",
+        "amount": "24.25"
+      }
+    ],
+    "subtotal": "121.26",
+    "discount_total": null,
+    "shipping_total": null,
+    "tax_total": "24.25",
+    "rounding_adjustment": null,
+    "total": "145.51",
+    "amount_paid": null,
+    "amount_due": null,
+    "payment_terms": "14 days",
+    "confidence": {
+      "supplier_name": 0.98,
+      "invoice_number": 0.97,
+      "issue_date": 0.97,
+      "due_date": 0.97,
+      "currency": 0.99,
+      "line_items": 0.95,
+      "subtotal": 0.98,
+      "tax_total": 0.97,
+      "total": 0.98
+    },
+    "issues": []
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "sampleId": "S02",
+  "sha256": "f853057a63cb8c623908d7c06ce649747774123e808754f270630176e0e3e820",
+  "filename": "S02-{packaging.slug}-2026-0917.pdf",
+  "effort": "medium",
+  "model": "claude-opus-5-6",
+  "stopReason": "end_turn",
+  "durationMs": 9400,
+  "usage": {
+    "input_tokens": 2500,
+    "output_tokens": 2400,
+    "cache_read_input_tokens": 2500,
+    "cache_creation_input_tokens": 0
+  },
+  "output": {
+    "document_type": "invoice",
+    "supplier": {
+      "name": "{packaging.name}",
+      "address": "San Antonio, TX",
+      "tax_id": "00-6629013",
+      "country": "US"
+    },
+    "buyer": {
+      "name": "{florist.name}",
+      "tax_id": null
+    },
+    "invoice_number": "2026-0917",
+    "issue_date": "2026-10-28",
+    "due_date": "2026-11-27",
+    "date_as_printed": "October 28, 2026",
+    "currency": "USD",
+    "amounts_include_tax": false,
+    "line_items": [
+      {
+        "description": "Kraft wrap roll 24 in x 900 ft",
+        "code": null,
+        "quantity": "4",
+        "unit_price": "38.50",
+        "tax_rate": null,
+        "amount": "154.00"
+      },
+      {
+        "description": "Satin ribbon 1.5 in, sage, 100 yd",
+        "code": null,
+        "quantity": "6",
+        "unit_price": "12.75",
+        "tax_rate": null,
+        "amount": "76.50"
+      },
+      {
+        "description": "Clear bouquet sleeves, pack of 100",
+        "code": null,
+        "quantity": "10",
+        "unit_price": "9.20",
+        "tax_rate": null,
+        "amount": "92.00"
+      },
+      {
+        "description": "Gift box, medium",
+        "code": null,
+        "quantity": "50",
+        "unit_price": "1.85",
+        "tax_rate": null,
+        "amount": "92.50"
+      }
+    ],
+    "tax_lines": [
+      {
+        "label": "Sales tax 8.25%",
+        "rate": "8.25",
+        "taxable_amount": null,
+        "amount": "34.24"
+      }
+    ],
+    "subtotal": "415.00",
+    "discount_total": null,
+    "shipping_total": "24.00",
+    "tax_total": "34.24",
+    "rounding_adjustment": null,
+    "total": "473.24",
+    "amount_paid": null,
+    "amount_due": null,
+    "payment_terms": "Net 30",
+    "confidence": {
+      "supplier_name": 0.98,
+      "invoice_number": 0.97,
+      "issue_date": 0.99,
+      "due_date": 0.99,
+      "currency": 0.98,
+      "line_items": 0.98,
+      "subtotal": 0.98,
+      "tax_total": 0.98,
+      "total": 0.99
+    },
+    "issues": []
+  }
+}

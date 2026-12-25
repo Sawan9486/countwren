@@ -1,0 +1,93 @@
+/* The only place colour values live. The contrast test reads this file. */
+:root {
+  --canvas: #eaf0ff;
+  --surface: #ffffff;
+  --ink: #101a3a;
+  --ink-muted: #4a5680;
+  --primary: #1f3bff;
+  --primary-strong: #162ccb;
+  --primary-wash: #e2e7ff;
+  --on-primary: #ffffff;
+  --rail-text: #dce3ff;
+  --lime: #d6ff3f;
+  --error: #ff5a2b;
+  --on-error: #210800;
+  --error-line: #f04a1a;
+  --error-text: #a32b06;
+  --error-wash: #ffe0d6;
+  --warning-text: #6d4b00;
+  --warning-wash: #fff0bf;
+  --success-text: #0b5b32;
+  --success-wash: #d9f7e4;
+  --divider: #e5eafb;
+  --border-input: #7382b8;
+
+  --shadow: 0 1px 2px rgb(16 26 58 / 0.08), 0 18px 40px rgb(16 26 58 / 0.14);
+
+  --rail-width: 4.75rem;
+  --inbox-width: 18.5rem;
+  --fields-width: 25.5rem;
+}
+
+@theme inline {
+  --color-*: initial;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-primary: var(--primary);
+  --color-primary-strong: var(--primary-strong);
+  --color-primary-wash: var(--primary-wash);
+  --color-on-primary: var(--on-primary);
+  --color-rail-text: var(--rail-text);
+  --color-lime: var(--lime);
+  --color-error: var(--error);
+  --color-on-error: var(--on-error);
+  --color-error-line: var(--error-line);
+  --color-error-text: var(--error-text);
+  --color-error-wash: var(--error-wash);
+  --color-warning-text: var(--warning-text);
+  --color-warning-wash: var(--warning-wash);
+  --color-success-text: var(--success-text);
+  --color-success-wash: var(--success-wash);
+  --color-divider: var(--divider);
+  --color-border-input: var(--border-input);
+
+  --font-*: initial;
+  --font-sans: var(--figtree), "Figtree Extra", "Figtree Stand-in", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+
+  /* Below this, only the smallest phones: 320 px wide. */
+  --breakpoint-xs: 22.5rem;
+  --text-*: initial;
+  --text-xs: 0.75rem;
+  --text-xs--line-height: 1rem;
+  --text-label: 0.78125rem;
+  --text-label--line-height: 1rem;
+  --text-base: 0.875rem;
+  --text-base--line-height: 1.25rem;
+  --text-md: 1rem;
+  --text-md--line-height: 1.5rem;
+  --text-total: 1.25rem;
+  --text-total--line-height: 1.625rem;
+  --text-lg: 1.3125rem;
+  --text-lg--line-height: 1.625rem;
+  --text-xl: 1.5625rem;
+  --text-xl--line-height: 1.875rem;
+  --text-2xl: 2.375rem;
+  --text-2xl--line-height: 2.625rem;
+  --text-3xl: 4rem;
+  --text-3xl--line-height: 4.125rem;
+
+  --radius-*: initial;
+  --radius-mark: 0.3125rem;
+  --radius-input: 0.6875rem;
+  --radius-doc: 0.75rem;
+  --radius-card: 1rem;
+  --radius-panel: 1.625rem;
+
+  --shadow-*: initial;
+  --shadow-doc: var(--shadow);
+}
