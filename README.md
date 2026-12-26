@@ -4,6 +4,8 @@ Invoices in, checked numbers out. Countwren reads invoice and receipt PDFs and p
 
 **Claude reads, code checks, a person approves.**
 
+**Live demo: [countwren.vercel.app](https://countwren.vercel.app)**. Press "Open the demo workspace"; there is nothing to sign up for.
+
 > **A demo with fictional data.** The bookkeeping practice, its clients and all suppliers are made up, and so are their tax numbers. Please don't upload real documents: uploaded files are deleted after 24 hours.
 >
 > **The public demo shows saved readings of 19 sample documents.** Everything after the reading (checks, review, history, export) is the real code. To read your own documents, use your own Anthropic key in the app.
@@ -62,7 +64,8 @@ Some decisions worth reading:
 - **A document is data.** Reading uses no tools and a fixed output schema. One of the test files is an invoice with hidden instructions in it, and it must change nothing.
 - **Visitors can't see each other.** Everybody opens the same demo account, so uploads and exports belong to one visit. Every query goes through `src/lib/people.ts`, and tests try to get around it.
 - **Exports aren't stored.** A stored copy would outlive an upload that has to be deleted, so a file is made when it is downloaded.
-- **Deleting on time doesn't depend on a schedule.** Uploads past 24 hours go when anybody opens a page or a file of the app. An hourly GitHub workflow and a daily job at the host, which also resets the demo, clean up when nobody does.
+- **Deleting on time doesn't depend on a schedule.** Uploads past 24 hours go when anybody opens a page or a file of the app. A daily job at the host cleans up when nobody does.
+- **Every visitor finds a fresh demo.** Everybody shares one workspace, so whoever opens it after a quiet half hour gets the samples back in their first state, in one transaction. Reading counts as work, so nobody is reset while using it (`src/lib/demo/use.ts`).
 
 ## Run it
 

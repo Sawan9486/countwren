@@ -38,7 +38,11 @@ export function S03Screen({ marks, lines }: { marks: Mark[]; lines: LineItem[] }
   const [tab, setTab] = useState<ReviewTab>("fields");
   return (
     <ListContext value={LIST}>
-      <MainFrame rail={<Rail current="inbox" counts={{ inbox: WAITING.length }} hideOnPhone />}>
+      <MainFrame
+        rail={
+          <Rail current="inbox" counts={{ inbox: WAITING.length }} hideOnPhone fromPublicPage />
+        }
+      >
         <InboxColumn hideOnPhone intro="8 to check, 5 need you" tag={<ModeTag mode="fixture" />}>
           {WAITING.map((doc) => (
             <InboxSlot key={doc.id}>

@@ -1,4 +1,5 @@
 import { getAuth, personOf } from "./auth";
+import { noteUse } from "./demo/use";
 import type { Person } from "./people";
 
 /** The one shape of every error: a code for the app and a sentence for the person. */
@@ -20,6 +21,7 @@ export function withUser<Context>(
     try {
       const session = await getAuth().api.getSession({ headers: request.headers });
       if (!session) return apiError(401, "signed_out", "Sign in to do that.");
+      await noteUse(session.user);
       return await handler(request, personOf(session), context);
     } catch (error) {
       const { pathname } = new URL(request.url);

@@ -84,6 +84,11 @@ test("the daily reset puts the demo back and deletes every upload, for the sched
   expect((await scheduled(reset, "wrong")).status).toBe(401);
   expect(await documentsOf(visitor)).toHaveLength(1);
 
+  // The seed has only just made these people. Nobody has been here for an hour.
+  await getDb()
+    .update(t.users)
+    .set({ updated_at: new Date(Date.now() - 3_600_000) })
+    .where(eq(t.users.workspace_id, demoId("workspace")));
   for (let time = 0; time < 2; time++) {
     expect((await scheduled(reset)).status).toBe(204);
     expect(await documentsOf(visitor)).toEqual([]);

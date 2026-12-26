@@ -4,6 +4,7 @@ import { nextCookies } from "better-auth/next-js";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { cache } from "react";
+import { noteUse } from "../demo/use";
 import { purgeDue } from "../files/purge";
 import { getDb } from "../db";
 import { accounts, sessions, users, verifications } from "../db/schema";
@@ -100,13 +101,16 @@ export const getSession = cache(async () => {
   return getAuth().api.getSession({ headers: request });
 });
 
-/** A layout and its page both ask who is there. One clean-up for both is enough. */
-const purgeOnce = cache(purgeDue);
+/** A layout and its page both ask who is there. Once for both is enough. */
+const beforePage = cache(async ({ user }: Session) => {
+  await noteUse(user);
+  await purgeDue();
+});
 
 /** For every page and route under /app: the signed-in person, or the sign-in page. */
 export async function requireUser() {
   const session = await getSession();
   if (!session) redirect("/login");
-  await purgeOnce();
+  await beforePage(session);
   return personOf(session);
 }

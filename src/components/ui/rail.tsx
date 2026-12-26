@@ -1,6 +1,7 @@
 import { IconCheck, IconDownload, IconHistory, IconInbox, IconLogout } from "@tabler/icons-react";
 import Link from "next/link";
 import { cn } from "@/lib/cn";
+import { FullPageLink } from "./full-page-link";
 import { WrenMark } from "./wren-mark";
 
 const ITEMS = [
@@ -18,13 +19,17 @@ export function Rail({
   counts = {},
   hideOnPhone,
   onSignOut,
+  fromPublicPage,
 }: {
   current: RailKey | null;
   counts?: Partial<Record<RailKey, number>>;
   hideOnPhone?: boolean;
   /** Shown at the foot of the rail. On phones the page itself has to offer it. */
   onSignOut?: () => Promise<void>;
+  /** In the styleguide. The app needs its own content policy, so the links load a full page. */
+  fromPublicPage?: boolean;
 }) {
+  const ItemLink = fromPublicPage ? FullPageLink : Link;
   return (
     <nav
       aria-label="Main"
@@ -45,7 +50,7 @@ export function Rail({
       <ul className="flex w-full justify-around md:flex-1 md:flex-col md:items-center md:justify-start md:gap-2 md:overflow-y-auto">
         {ITEMS.map(({ key, label, href, Icon }) => (
           <li key={key}>
-            <Link
+            <ItemLink
               href={href}
               aria-current={current === key ? "page" : undefined}
               className={cn(
@@ -73,7 +78,7 @@ export function Rail({
               </span>
               {label}
               {!!counts[key] && <span className="sr-only">, {counts[key]} waiting</span>}
-            </Link>
+            </ItemLink>
           </li>
         ))}
       </ul>

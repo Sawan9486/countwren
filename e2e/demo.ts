@@ -1,5 +1,6 @@
 import { execFileSync } from "node:child_process";
 import { expect, type Page } from "@playwright/test";
+import { Client } from "pg";
 import { serverEnv } from "../playwright.config";
 
 /** Puts the demo workspace into its first state. Uploads of earlier tests are gone afterwards. */
@@ -33,4 +34,12 @@ export async function watchOutside(page: Page): Promise<string[]> {
   });
   await page.route("https://**", (route) => route.abort());
   return outside;
+}
+
+/** As if nobody had used the demo for this long. */
+export async function quietFor(minutes: number) {
+  const db = new Client({ connectionString: serverEnv.DATABASE_URL });
+  await db.connect();
+  await db.query("update users set updated_at = now() - make_interval(mins => $1)", [minutes]);
+  await db.end();
 }

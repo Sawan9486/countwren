@@ -53,7 +53,7 @@ export const GET = withUser<{ params: Promise<{ id: string }> }>(
         "Content-Length": String(bytes.byteLength),
         "Content-Disposition": attachment(doc.filename),
         "X-Content-Type-Options": "nosniff",
-        "Content-Security-Policy": "default-src 'none'; sandbox",
+        "Content-Security-Policy": "default-src 'none'; frame-ancestors 'none'; sandbox",
         "Cross-Origin-Resource-Policy": "same-origin",
         "Cache-Control": "private, no-store",
       },

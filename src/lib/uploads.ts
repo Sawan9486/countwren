@@ -184,7 +184,7 @@ async function findByHash(user: Person, hash: string): Promise<Seen | undefined>
   });
   if (!found) return undefined;
   if (found.storage === "blob" && found.expires_at && found.expires_at <= new Date()) {
-    // Its time is up and the hourly clean-up hasn't come by yet.
+    // Its time was up only after this request's own clean-up.
     await deleteStored(getDb(), getStorage(), found);
     return undefined;
   }

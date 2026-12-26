@@ -7,7 +7,7 @@ import { failStuck } from "@/lib/reading/read-document";
 
 export const dynamic = "force-dynamic";
 
-/** Called every hour by the purge-uploads workflow, if GitHub runs it. Nothing depends on that. */
+/** For any schedule that knows the secret. None calls it now, and nothing depends on it. */
 export const GET = forScheduler(async () => {
   const storage = getStorage();
   const { deleted, failed } = await purgeUploads(getDb(), storage);

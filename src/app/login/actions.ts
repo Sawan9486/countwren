@@ -5,6 +5,7 @@ import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { z } from "zod";
 import { getAuth } from "@/lib/auth";
+import { freshenDemo } from "@/lib/demo/use";
 import { getEnv } from "@/lib/env";
 import { visitorKey } from "@/lib/limits/ip";
 import { allowDemoSignIn, allowSignIn } from "@/lib/limits/rules";
@@ -25,7 +26,11 @@ async function signIn(
   if (!(await allowed(visitorKey(sent))))
     return { email, error: "Too many tries. Wait 15 minutes, then try again." };
   try {
-    await getAuth().api.signInEmail({ body: { email, password }, headers: sent });
+    const { user } = await getAuth().api.signInEmail({
+      body: { email, password },
+      headers: sent,
+    });
+    await freshenDemo(user);
   } catch (error) {
     if (error instanceof APIError && error.statusCode < 500)
       return { email, error: "That email and password don't match. Check both and try again." };

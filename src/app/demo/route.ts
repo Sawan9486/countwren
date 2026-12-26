@@ -1,5 +1,6 @@
 import { APIError } from "better-auth/api";
 import { getAuth, getSession } from "@/lib/auth";
+import { freshenDemo } from "@/lib/demo/use";
 import { getEnv } from "@/lib/env";
 import { visitorKey } from "@/lib/limits/ip";
 import { allowDemoSignIn } from "@/lib/limits/rules";
@@ -16,13 +17,18 @@ export async function POST(request: Request): Promise<Response> {
   const from = request.headers.get("sec-fetch-site");
   if (from && from !== "same-origin") return goTo("/");
   // Whoever is signed in stays who they are, with their uploads.
-  if (await getSession()) return goTo("/app");
+  const session = await getSession();
+  if (session) {
+    await freshenDemo(session.user);
+    return goTo("/app");
+  }
   if (!(await allowDemoSignIn(visitorKey(request.headers)))) return goTo("/login?demo=busy");
   try {
-    await getAuth().api.signInEmail({
+    const { user } = await getAuth().api.signInEmail({
       body: { email: "demo@example.com", password: getEnv().DEMO_PASSWORD },
       headers: request.headers,
     });
+    await freshenDemo(user);
   } catch (error) {
     console.error("demo sign-in failed", error instanceof APIError ? error.statusCode : "unknown");
     return goTo("/login?demo=failed");
